@@ -4,7 +4,7 @@ We need to lay out a Roadmap for updating TileMill and set some Milestones. This
 
 TENTATIVE
 
-Milestone 1 - TileMill v1.0.1:
+Milestone 1 - TileMill v1.0.0:
 Update core mapping libraries
 - Carto upgraded to v1.0.0, and all affected dependencies updated as well
 - All dependencies updated to newest versions possible, without major work
@@ -18,7 +18,7 @@ Bring all forked project dependencies either in the project, or updated to use c
 - Bones
 - SphericalMercator
 
-Milestone 3 - TileMill v1.2:
+Milestone 3 - TileMill v1.2.0:
 Add additional requested features, such as:
 - Export enhanced functionality: 
   - define/display scale factor
