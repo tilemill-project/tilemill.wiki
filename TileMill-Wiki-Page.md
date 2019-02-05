@@ -2,7 +2,7 @@
 
 We need to lay out a Roadmap for updating TileMill and set some Milestones. This is a work in progress:
 
-**TENTATIVE**
+### **TENTATIVE**
 
 ## Milestone 1 - TileMill v1.0.0: Reset the base
 * Merge tileoven back into tilemill
