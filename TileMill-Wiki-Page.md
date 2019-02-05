@@ -35,7 +35,7 @@ We need to lay out a Roadmap for updating TileMill and set some Milestones. This
 * Update sphericalmercator to have an @mapbox scope and to the latest version (v1.1.0)_ - Don't know if this will require that we update other libraries to add scope to their require statements! It might also need to be updated since it appears to refer to itself without a scope_
 * Update carto to latest version (v1.2.0)
 
-## Milestone 3: Bring forked project dependencies into tilemill-project
+## Milestone 3 - Bring forked project dependencies into tilemill-project
 * Bring tilelive over from fork into tilemill-project (may need to update this in order to scope and upgrade mbtiles)
 * Bring bones over from fork into tilemill-project
 
@@ -51,12 +51,12 @@ We need to lay out a Roadmap for updating TileMill and set some Milestones. This
     * Clean up any remaining security GitHub alerts
     * Add mocha tests to provide as much coverage as possible
 
-## Milestone 4 - Project administrative cleanup
+## Milestone 5 - Project administrative cleanup
 * Review old branches and either complete the intent of the branch or remove the branch if no longer needed
 * Do a quick pass review of old issues deleting ones that are not clearly still useful/applicable
 * Bring useful/applicable issues up to date and start fixing them
 
-## Milestone 5 - TileMill v1.2.0: Add additional requested features, such as:
+## Milestone 6 - TileMill v1.2.0: Add additional requested features, such as:
 * Export enhanced functionality:
     * define/display scale factor
     * bounding box with aspect ratio set
@@ -65,9 +65,9 @@ We need to lay out a Roadmap for updating TileMill and set some Milestones. This
 * Display Legend on final export
 * Display Scale on final export
 
-## Milestone 6 - TileMill v1.3.0: Package for easier installs on different platforms
+## Milestone 7 - TileMill v1.3.0: Package for easier installs on different platforms
 * Create a package for mac
 * Create launch script for mac that will start the server and launch the localhost:20009 URL
 * See if anyone wants to create packages and launchers for other platforms
 
-## Milestone 7 - TileMill v2.0.0: Replace bones with electron
+## Milestone 8 - TileMill v2.0.0: Replace bones with electron
