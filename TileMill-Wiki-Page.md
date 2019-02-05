@@ -1,35 +1,35 @@
-## TileMill Roadmap
+# TileMill Roadmap
 
 We need to lay out a Roadmap for updating TileMill and set some Milestones. This is a work in progress:
 
-TENTATIVE
+**TENTATIVE**
 
-Milestone 1 - TileMill v1.0.0: Reset the base
+## Milestone 1 - TileMill v1.0.0: Reset the base
 * Merge tileoven back into tilemill
 * Upgrade dependent packages to the latest production version (where it does not result in errors):
     * backbone
-		○ backbone-dirty
-		○ chrono
-		○ connect
-		○ express
-		○ generic-pool
-		○ glob
-		○ jquery
-		○ jsdom
-		○ JSV
-		○ millstone
-		○ mkdirp
-		○ modestmaps
-		○ optimist
-		○ request
-		○ rimraf
-		○ sax
-		○ semver
-		○ step
-		○ tilelive-mapnik
-		○ underscore
-		○ wax
-		○ xmlhttprequest
+    * backbone-dirty
+    * chrono
+    * connect
+    * express
+    * generic-pool
+    * glob
+    * jquery
+    * jsdom
+    * JSV
+    * millstone
+    * mkdirp
+    * modestmaps
+    * optimist
+    * request
+    * rimraf
+    * sax
+    * semver
+    * step
+    * tilelive-mapnik
+    * underscore
+    * wax
+    * xmlhttprequest
 
 Milestone 2 - TileMill v1.0.1: Update easier core mapping libraries
 	• Update sphericalmercator to have an @mapbox scope and to the latest version (v1.1.0) - Don't know if this will require that we update other libraries to add scope to their require statements! It might also need to be updated since it appears to refer to itself without a scope
