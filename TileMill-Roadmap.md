@@ -29,6 +29,8 @@ We need to lay out a Roadmap for updating TileMill and set some Milestones. This
     * underscore
     * wax
     * xmlhttprequest
+* Update the TileMill Wiki to have good instructions for how to install and run TileMill
+* Update the [OSM Wiki for TileMill](https://wiki.openstreetmap.org/wiki/TileMill)
 
 ## Milestone 2 - TileMill v1.0.1: Prepare to upgrade core mapping libraries
 * Update sphericalmercator to have an @mapbox scope and to the latest version (v1.1.0)_ - Don't know if this will require that we update other libraries to add scope to their require statements! It might also need to be updated since it appears to refer to itself without a scope_
