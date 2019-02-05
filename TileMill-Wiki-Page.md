@@ -4,30 +4,73 @@ We need to lay out a Roadmap for updating TileMill and set some Milestones. This
 
 TENTATIVE
 
-Milestone 1 - TileMill v1.0.0:
-Update core mapping libraries
-- Carto upgraded to v1.0.0, and all affected dependencies updated as well
-- All dependencies updated to newest versions possible, without major work
-- Mapnik upgraded to v3.6.2
-- Update NPM to be able to install from NPM?
-- Mocha tests updated to provide as much coverage as possible
+Milestone 1 - TileMill v1.0.0: Reset the base
+* Merge tileoven back into tilemill
+* Upgrade dependent packages to the latest production version (where it does not result in errors):
+    * backbone
+		○ backbone-dirty
+		○ chrono
+		○ connect
+		○ express
+		○ generic-pool
+		○ glob
+		○ jquery
+		○ jsdom
+		○ JSV
+		○ millstone
+		○ mkdirp
+		○ modestmaps
+		○ optimist
+		○ request
+		○ rimraf
+		○ sax
+		○ semver
+		○ step
+		○ tilelive-mapnik
+		○ underscore
+		○ wax
+		○ xmlhttprequest
 
-Milestone 2 - TileMill v1.1.0:
-Bring all forked project dependencies either in the project, or updated to use current maintained versions
-- Tilelive
-- Backbone
-- Bones
-- SphericalMercator
+Milestone 2 - TileMill v1.0.1: Update easier core mapping libraries
+	• Update sphericalmercator to have an @mapbox scope and to the latest version (v1.1.0) - Don't know if this will require that we update other libraries to add scope to their require statements! It might also need to be updated since it appears to refer to itself without a scope
+	• Update carto to latest version (v1.2.0)
 
-Milestone 3 - TileMill v1.2.0:
-Add additional requested features, such as:
-- Export enhanced functionality: 
-  - define/display scale factor
-  - bounding box with aspect ratio set
-  - easily reuse prior export definition
-- Import images onto final export
-- Display Legend on final export
-- Display Scale on final export
+Milestone 3: Bring forked project dependencies into tilemill-project
+	• Bring tilelive over from fork into tilemill-project (may need to update this in order to scope and upgrade mbtiles)
+	• Bring bones over from fork into tilemill-project
 
-Milestone 4 - Packaging for easier installs on different platforms
-Milestone 5 - Standalone GUI, such as Electron
+Milestone 3 - TileMill v1.1.0: Update all core mapping libraries
+	• Upgrade mapnik to the latest version (v4.2.1)
+		○ Will require simultaneous upgrade of the following due to sqlite3 dependency:
+			§ Upgrade sqlite3 to latest version (v4.0.6)
+			§ Get access to tilemill-project/millstone
+			§ Upgrade millstone to latest version and upgrade to handle newer sqlite3
+			§ Update mbtiles to have an @mapbox scope and to the latest version (v0.10.0)
+	• Verify that npm install deprecation warnings are all gone
+	• Verify that npm outdated is clean
+	• Clean up any remaining security GitHub alerts
+	• Add mocha tests to provide as much coverage as possible
+
+Milestone 4 - Project administrative cleanup
+	• Review old branches and either complete the intent of the branch or remove the branch if no longer needed
+	• Do a quick pass review of old issues deleting ones that are not clearly still useful/applicable.
+	• Work 
+
+Milestone 5 - TileMill v1.2.0: Add additional requested features, such as:
+	• Export enhanced functionality:
+		○ define/display scale factor
+		○ bounding box with aspect ratio set
+		○ easily reuse prior export definition
+	• Import images onto final export
+	• Display Legend on final export
+	• Display Scale on final export
+
+Milestone 6 - TileMill v1.3.0: Package for easier installs on different platforms
+
+	• Create a package for mac
+	• Create launch script for mac that will start the server and launch the localhost:20009 URL
+	• See if anyone wants to create packages and launchers for other platforms
+
+Milestone 7 - TileMill v2.0.0: Replace bones with electron
+
+	• ???
