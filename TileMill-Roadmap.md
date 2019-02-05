@@ -30,15 +30,12 @@ We need to lay out a Roadmap for updating TileMill and set some Milestones. This
     * wax
     * xmlhttprequest
 
-## Milestone 2 - TileMill v1.0.1: Update easier core mapping libraries
+## Milestone 2 - TileMill v1.0.1: Prepare to upgrade core mapping libraries
 * Update sphericalmercator to have an @mapbox scope and to the latest version (v1.1.0)_ - Don't know if this will require that we update other libraries to add scope to their require statements! It might also need to be updated since it appears to refer to itself without a scope_
-* Update carto to latest version (v1.2.0)
-
-## Milestone 3 - Bring forked project dependencies into tilemill-project
 * Bring tilelive over from fork into tilemill-project (may need to update this in order to scope and upgrade mbtiles)
 * Bring bones over from fork into tilemill-project
 
-## Milestone 4 - TileMill v1.1.0: Update all core mapping libraries
+## Milestone 3 - TileMill v1.1.0: Upgrade remaining core mapping libraries
 * Upgrade mapnik to the latest version (v4.2.1)
     * Will require simultaneous upgrade of the following due to sqlite3 dependency:
         * Upgrade sqlite3 to latest version (v4.0.6)
@@ -50,13 +47,13 @@ We need to lay out a Roadmap for updating TileMill and set some Milestones. This
     * Clean up any remaining security GitHub alerts
     * Add mocha tests to provide as much coverage as possible
 
-## Milestone 5 - TileMill v1.1.*: Project administrative cleanup
+## Milestone 4 - TileMill v1.1.*: Project administrative cleanup
 * Review old branches and either complete the intent of the branch or remove the branch if no longer needed
 * Do a quick pass review of old issues deleting ones that are not clearly still useful/applicable
 * Bring useful/applicable issues up to date and start fixing them
 * Enable brew install of TileMill
 
-## Milestone 6 - TileMill v1.2.0: Add additional requested features, such as:
+## Milestone 5 - TileMill v1.2.0: Add additional requested features, such as:
 * Export enhanced functionality:
     * define/display scale factor
     * bounding box with aspect ratio set
@@ -64,10 +61,12 @@ We need to lay out a Roadmap for updating TileMill and set some Milestones. This
 * Import images onto final export
 * Display Legend on final export
 * Display Scale on final export
+* Support the ability for a project to "point at / include" global stylesheets (mss)
+* Support the ability for a project to "include" pieces of a project (mml) file by pointing to another file
 
-## Milestone 7 - TileMill v1.3.0: Package for easier installs on different platforms
+## Milestone 6 - TileMill v1.3.0: Package for easier installs on different platforms
 * Create a package for mac
 * Create launch script for mac that will start the server and launch the localhost:20009 URL
 * See if anyone wants to create packages and launchers for other platforms
 
-## Milestone 8 - TileMill v2.0.0: Replace bones with electron
+## Milestone 7 - TileMill v2.0.0: Replace bones with electron
