@@ -1,12 +1,12 @@
 Welcome to the TileMill!
 
-#History
+# History
 TileMill is a project originally created by the awesome technologists at [Mapbox](https://www.mapbox.com). Unfortunately for TileMill users, several years ago, [Mapbox](https://www.mapbox.com) decided to head in a different direction with their products/services. Essentially, they planned to move to a model where customers use their map rendering engine as a service and they host the rendered map data. In addition, TileMill only renders raster maps and [Mapbox](https://www.mapbox.com) wanted to change their rendering engine to render vector maps which has the pro of creating much smaller map data and the con of making it more difficult to keep any proprietary source map data secret. So, [Mapbox](https://www.mapbox.com) is an excellent solution for many people but not for everyone. There are still a small number of us out there that want to keep tighter control on our map data or that just want to have much more control over the rendering process, and who are willing to deal with the very large map data sets that are created.
 
 So, around 2012 or 2013, [Mapbox](https://www.mapbox.com) moved the GitHub TileMill project from the mapbox organization to a new tilemill-project organization with the intention of handing off maintenance of TileMill to the users of the tool. TileMill then sat fairly idle with occasional help coming from [Mapbox](https://www.mapbox.com) when there were questions. In 2019, we decided that we should work to get TileMill updated and actively maintained once again for the small community for whom it is a good fit. We decided to start by merging a fork from florinf called TileOven back in to TileMill since Florian had kept his fork more up to date than any other that we found. In hist fork, he only did testing on Linux and simplified it by dropping support for standalone apps for various platforms (only runs within a browser). We hope to possibly re-instate the standalone apps for various platforms in the future but for now will stick with running it in a browser.
 
-#Roadmap
+# Roadmap
 If you would like to see more information about our Roadmap for TileMill, check out the [TileMill Roadmap](https://github.com/tilemill-project/tilemill/wiki/TileMill-Roadmap).
 
-#Installation Instructions
+# Installation Instructions
 If you would like instructions for how yo can install TileMill, check out the [TileMill Installation Instructions](https://github.com/tilemill-project/tilemill/wiki/How-to-Install-TileMill)
