@@ -51,7 +51,7 @@ We need to lay out a Roadmap for updating TileMill and set some Milestones. This
     * Clean up any remaining security GitHub alerts
     * Add mocha tests to provide as much coverage as possible
 
-## Milestone 5 - Project administrative cleanup
+## Milestone 5 - TileMill v1.1.*: Project administrative cleanup
 * Review old branches and either complete the intent of the branch or remove the branch if no longer needed
 * Do a quick pass review of old issues deleting ones that are not clearly still useful/applicable
 * Bring useful/applicable issues up to date and start fixing them
