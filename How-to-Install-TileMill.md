@@ -1,6 +1,6 @@
 # UNDER CONSTRUCTION - NOT READY FOR USE
 
-# TileMill
+## TileMill
 
 Actually, generation of the tile database was the more time consuming part of the task, especially since I had not worked with maps before. Here's a run down of what it took. TileMill will help you style maps. 
 
