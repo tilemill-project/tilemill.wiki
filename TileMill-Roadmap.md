@@ -1,5 +1,3 @@
-# TileMill Roadmap
-
 We need to lay out a Roadmap for updating TileMill and set some Milestones. This is a work in progress:
 
 ### **TENTATIVE**
