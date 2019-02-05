@@ -7,7 +7,7 @@ We need to lay out a Roadmap for updating TileMill and set some Milestones. This
 * Upgrade easier dependent packages to the latest production version:
     * backbone
     * backbone-dirty
-    * carto
+    * carto (partial upgrade to v1.0.1)
     * chrono
     * connect
     * express
@@ -42,10 +42,11 @@ We need to lay out a Roadmap for updating TileMill and set some Milestones. This
         * Get access to tilemill-project/millstone
         * Upgrade millstone to latest version and upgrade to handle newer sqlite3
         * Update mbtiles to have an @mapbox scope and to the latest version (v0.10.0)
-    * Verify that npm install deprecation warnings are all gone
-    * Verify that npm outdated is clean
-    * Clean up any remaining security GitHub alerts
-    * Add mocha tests to provide as much coverage as possible
+* Upgrade carto to the latest version (v1.2.0)
+* Verify that npm install deprecation warnings are all gone
+* Verify that npm outdated is clean
+* Clean up any remaining security GitHub alerts
+* Add mocha tests to provide as much coverage as possible
 
 ## Milestone 4 - TileMill v1.1.*: Project administrative cleanup
 * Review old branches and either complete the intent of the branch or remove the branch if no longer needed
