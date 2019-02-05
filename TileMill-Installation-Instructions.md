@@ -1,11 +1,3 @@
-# Intro
-
-Recently, I had to implement an offline mapping solution for an iOS application. Here's a walkthrough of how to do it. 
-
-# Summary
-
-I generated a tile database using [TileMill](http://mapbox.com/tilemill/). I used the [Route-Me iOS library](https://github.com/route-me/route-me) which provides a map view that supports offline tile sources. 
-
 # TileMill
 
 Actually, generation of the tile database was the more time consuming part of the task, especially since I had not worked with maps before. Here's a run down of what it took. TileMill will help you style maps. 
