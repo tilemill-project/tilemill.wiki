@@ -29,7 +29,7 @@ We need to lay out a Roadmap for updating TileMill and set some Milestones. This
     * underscore
     * wax
     * xmlhttprequest
-* Update the TileMill Wiki to have good instructions for how to install and run TileMill
+* Update the [TileMill Wiki](https://github.com/tilemill-project/tilemill/wiki/How-to-Install-TileMill) to have good instructions for how to install and run TileMill
 * Update the [OSM Wiki for TileMill](https://wiki.openstreetmap.org/wiki/TileMill)
 
 ## Milestone 2 - TileMill v1.0.1: Prepare to upgrade core mapping libraries
