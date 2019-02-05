@@ -4,9 +4,10 @@ We need to lay out a Roadmap for updating TileMill and set some Milestones. This
 
 ## Milestone 1 - TileMill v1.0.0: Reset the base
 * Merge tileoven back into tilemill
-* Upgrade dependent packages to the latest production version (where it does not result in errors):
+* Upgrade easier dependent packages to the latest production version:
     * backbone
     * backbone-dirty
+    * carto
     * chrono
     * connect
     * express
@@ -53,6 +54,7 @@ We need to lay out a Roadmap for updating TileMill and set some Milestones. This
 * Review old branches and either complete the intent of the branch or remove the branch if no longer needed
 * Do a quick pass review of old issues deleting ones that are not clearly still useful/applicable
 * Bring useful/applicable issues up to date and start fixing them
+* Enable brew install of TileMill
 
 ## Milestone 6 - TileMill v1.2.0: Add additional requested features, such as:
 * Export enhanced functionality:
