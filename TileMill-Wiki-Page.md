@@ -9,6 +9,7 @@ Update core mapping libraries
 - Carto upgraded to v1.0.0, and all affected dependencies updated as well
 - All dependencies updated to newest versions possible, without major work
 - Mapnik upgraded to v3.6.2
+- Update NPM to be able to install from NPM?
 - Mocha tests updated to provide as much coverage as possible
 
 Milestone 2 - TileMill v1.1.0:
