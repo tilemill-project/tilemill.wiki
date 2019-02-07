@@ -38,7 +38,7 @@ We need to lay out a Roadmap for updating TileMill and set some Milestones. This
 * Bring tilelive over from fork into tilemill-project (may need to update this in order to scope and upgrade mbtiles)
 * Bring bones over from fork into tilemill-project
 
-## Milestone 3 - TileMill v1.1.0: Upgrade remaining core mapping libraries
+## Milestone 3 - TileMill v1.0.2: Upgrade remaining core mapping libraries
 * Upgrade mapnik to the latest version (v4.2.1)
     * Will require simultaneous upgrade of the following due to sqlite3 dependency:
         * Upgrade sqlite3 to latest version (v4.0.6)
