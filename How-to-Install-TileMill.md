@@ -2,10 +2,6 @@
 
 ## TileMill
 
-Actually, generation of the tile database was the more time consuming part of the task, especially since I had not worked with maps before. Here's a run down of what it took. TileMill will help you style maps. 
-
-Getting started, I installed the application and tried to use built-in features to style the map. I quickly realized I would need to import some data sources to get the map I wanted. 
-
 After more research, I found this project called [OSM Bright](https://github.com/mapbox/osm-bright/) by the company that produces TileMill, MapBox. I used the [OSM Bright Mac OS X Quickstart](http://mapbox.com/tilemill/docs/guides/osm-bright-mac-quickstart/) to set everything up. The script that follows runs through most of the steps required in the Quickstart.
 
 ## Database setup
