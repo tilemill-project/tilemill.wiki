@@ -75,4 +75,4 @@ We need to lay out a Roadmap for updating TileMill and set some Milestones. This
 ## Milestone 7 - TileMill v2.0.0: Replace bones with electron
 
 # Open Questions
-* Is OSM Bright still an active project? The osx quickstart for it is a broken link. Do we need to pull that into the tilemill-project?
+* Is OSM Bright still an active project? The osx quickstart for it is a broken link. Do we need to pull that into the tilemill-project or see if mapbox is willing to maintain it?
