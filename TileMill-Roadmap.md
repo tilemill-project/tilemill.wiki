@@ -32,6 +32,7 @@ We need to lay out a Roadmap for updating TileMill and set some Milestones. This
 * Update the [TileMill Wiki](https://github.com/tilemill-project/tilemill/wiki/How-to-Install-TileMill) to have good instructions for how to install and run TileMill
 * Update the [OSM Wiki for TileMill](https://wiki.openstreetmap.org/wiki/TileMill)
 * Update [GitHub Pages documentation](https://tilemill-project.github.io/tilemill/)
+
 [Release Plan and Status for Milestone 1 - v1.0.1](https://github.com/tilemill-project/tilemill/wiki/Milestone-1---v1.0.0)
 
 ## Milestone 2 - TileMill v1.0.1: Prepare to upgrade core mapping libraries
