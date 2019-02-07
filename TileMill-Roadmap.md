@@ -73,3 +73,6 @@ We need to lay out a Roadmap for updating TileMill and set some Milestones. This
 * See if anyone wants to create packages and launchers for other platforms
 
 ## Milestone 7 - TileMill v2.0.0: Replace bones with electron
+
+# Open Questions
+* Is OSM Brite still an active project or do we need to pull that into the tilemill-project?
