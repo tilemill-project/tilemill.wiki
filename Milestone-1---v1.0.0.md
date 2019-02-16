@@ -17,7 +17,8 @@
  - Create v1.0.0 tag
  - Publish v1.0.0 as a release
  - Pull v1.0.0-dev into gh-pages
-9. Do a fresh install and run from the v1.0.0 release as a final test
+9. Verify that documentation is now the new documentation
+10. Do a fresh install and run from the v1.0.0 release as a final test
 
 ## Schedule
 - Release Date: 
