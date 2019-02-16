@@ -13,10 +13,10 @@
  - Perhaps lots of ad-hoc testing is adequate, in addition to the standard mocha tests
 7. Remove v1.0.0-dev from tilemillinstall.sh
 8. Figure out release process (versioning, branches, etc)
- - Merge v1.0.0-dev into Master
+ - Pull v1.0.0-dev into Master
  - Create v1.0.0 tag
- - Define v1.0.0 as a release in GitHub (however that is done)
- - (any other steps?)
+ - Publish v1.0.0 as a release
+ - Pull v1.0.0-dev into gh-pages
 9. Do a fresh install and run from the v1.0.0 release as a final test
 
 ## Schedule
